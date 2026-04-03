@@ -2,7 +2,7 @@ import random
 import time
 
 class OTPSystem:
-    def _init_(self):
+    def __init__(self):
         self.otp = None
         self.expiry_time = None
         self.max_attempts = 3
